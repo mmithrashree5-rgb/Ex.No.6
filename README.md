@@ -1,7 +1,8 @@
 # Ex.No.6 AI-Assisted Programming and Debugging
 
 # Date:07-12-2026
-# Register no:212224040255
+# Register no:212225060154
+#Name : MITHRASHREE U
 
 # Explanation:
 Experiment the persona pattern as a programmer for any specific applications related with your interesting area. 
